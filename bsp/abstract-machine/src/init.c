@@ -62,6 +62,7 @@ int main() {
   extern void __am_cte_init();
   __am_cte_init();
   extern int entry(void);
+
   entry();
   return 0;
 }

@@ -27,6 +27,11 @@ static Context* ev_handler(Event e, Context *c) {
       c = *(Context **)to;
       break;
     }
+
+    case EVENT_IRQ_TIMER:
+    case EVENT_IRQ_IODEV:
+      break;
+
     default: printf("Unhandled event ID = %d\n", e.event); assert(0);
   }
   return c;
